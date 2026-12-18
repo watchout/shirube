@@ -1,0 +1,18 @@
+{
+  "schema": "sds-audit-items/1",
+  "cell_id": "AUDIT-METHOD-CODEX-SEAT-REQUEST-LINES",
+  "items": [
+    {
+      "id": "RL-1",
+      "criterion": "差分が docs/sds/audit-method.md §2 の依頼の本文の段落に足した 1 文と、この項目の file だけで、checker・profile・workflow・ほかの文を変えていないか"
+    },
+    {
+      "id": "RL-2",
+      "criterion": "足した 2 行の字が CTO の決め（iyasaka-arc#57 7825222770）の字と一致し、決めを写さず URL と本文 SHA-256 で参照しているか。当てる範囲が Codex の席（柵の中の席）の書いた PR に限られているか"
+    },
+    {
+      "id": "RL-3",
+      "criterion": "（記録）この 2 行が文の約束で、機械の守り（中継が席の枝の PR の監査を、書けない・網の無い囲いで起こす形）の代わりにならない事が、文から読み取れるか"
+    }
+  ]
+}
